@@ -1,0 +1,2 @@
+Welcome to the Atmosphere wiki!
+Currently this wiki is under construction, to be hopefully given a first "release" with 0.7. If you have anything to add to Atmosphere's codebase, feel free to make a PR! If you can't, feel free to help this wiki!
